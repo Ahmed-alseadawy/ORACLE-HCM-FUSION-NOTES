@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "e87bc2ae58d7391f",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f8a7bd4a0c5efdc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d1ff40a96304202f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Core HR Terminologies.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Core HR Terminologies"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1211e230a36c40bf",
+    "type": "split",
+    "children": [
+      {
+        "id": "b7cc5fd904697bb6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "861ec6e967673de0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "cd413dd018678695",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "9669538eb42e60c5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 249.5
+  },
+  "right": {
+    "id": "e7c97ac904b8e4fd",
+    "type": "split",
+    "children": [
+      {
+        "id": "1c8a05fc0301c495",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e429e26f3d8a4d1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "GRADE/GRADE.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for GRADE"
+            }
+          },
+          {
+            "id": "9d5730d4b37371dc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "HCM MINDMAP.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from HCM MINDMAP"
+            }
+          },
+          {
+            "id": "6bead7c44a11bbfc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8ba0bcdd00f96077",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "HCM MINDMAP.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of HCM MINDMAP"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "d1ff40a96304202f",
+  "lastOpenFiles": [
+    "DEPARTMENT TREES/DEPARTMENT TREES.md",
+    "Core HR Terminologies.md",
+    "ENTERPRISE/ENTERPRISE.md",
+    "CORE HR MODULE.md",
+    "ORACLE HCM FUSION.md",
+    "Oracle HCM Fusion.canvas",
+    "Untitled.base",
+    "ADDRESS FORMAT/ADDRESS FORMAT.md",
+    "ADDRESS FORMAT/address format.png",
+    "POSITIONS/POSITIONS.md",
+    "POSITIONS/POSITIONS 4.png",
+    "JOB/JOB.md",
+    "JOB FAMILIES/JOB FAMILIES.md",
+    "LEGAL ENTITY/LEGAL ENTITY.md",
+    "APPROVAL ROLE/APPROVAL ROLE.md",
+    "PERSON/PERSON.canvas",
+    "ORGANIZATION TREE/ORGANIZATION TREE.md",
+    "GRADE LADDERS/GRADE LADDERS.md",
+    "GRADE RATES/GRADE RATES.md",
+    "GRADE & GRADE STEPS/GRADES & GRADE STEPS.md",
+    "DEPARTMENTS/DEPARTMENTS.md",
+    "ENTERPRISE 2.png",
+    "PERSON",
+    "New folder",
+    "POSITIONS/POSITIONS.png",
+    "POSITIONS/POSITIONS 8.png",
+    "POSITIONS/POSITIONS 7.png",
+    "POSITIONS/POSITIONS 6.png",
+    "POSITIONS/POSITIONS 5.png",
+    "POSITIONS/POSITIONS 3.png",
+    "POSITIONS/POSITIONS 2.png",
+    "POSITIONS",
+    "ORGANIZATION TREE",
+    "LOCATIONS/LOCATIONS.md",
+    "LOCATIONS",
+    "LEGAL ENTITY",
+    "JOB FAMILIES",
+    "JOB",
+    "ENTERPRISE",
+    "LOCATIONS.md",
+    "ENTERPRISE.md",
+    "PERSON.canvas",
+    "().md",
+    "POSITIONS.md",
+    "ORGANIZATION TREE.md",
+    "JOB.md",
+    "LEGAL ENTITY.md",
+    "JOB FAMILIES.md"
+  ]
+}

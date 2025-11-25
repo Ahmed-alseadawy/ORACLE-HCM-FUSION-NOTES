@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"c46c5dfae436c702","type":"text","text":"WORKER","x":-120,"y":-280,"width":120,"height":60,"color":"1"},
+		{"id":"d4dd09c41db66af7","type":"text","text":"PERSON","x":-360,"y":-140,"width":120,"height":60,"color":"3"},
+		{"id":"a8dec347d3eae233","type":"text","text":"EMPLOYEE","x":80,"y":-353,"width":148,"height":60,"color":"6"},
+		{"id":"bb78aa5a55cdd174","type":"text","text":"CONTINGENT","x":120,"y":-250,"width":156,"height":60,"color":"5"},
+		{"id":"0d6f69f7dc8922df","type":"text","text":"PENDING WORKER","x":154,"y":-140,"width":199,"height":51},
+		{"id":"9a2445d0629ce83c","type":"text","text":"NONWORKER","x":-133,"y":-3,"width":153,"height":60,"color":"4"}
+	],
+	"edges":[
+		{"id":"ad32c57644c10525","fromNode":"d4dd09c41db66af7","fromSide":"right","toNode":"c46c5dfae436c702","toSide":"left"},
+		{"id":"f46656631eba34e2","fromNode":"c46c5dfae436c702","fromSide":"right","toNode":"a8dec347d3eae233","toSide":"left"},
+		{"id":"b953f5fc78a1d3b5","fromNode":"c46c5dfae436c702","fromSide":"right","toNode":"bb78aa5a55cdd174","toSide":"left"},
+		{"id":"fe0032f2891b247b","fromNode":"c46c5dfae436c702","fromSide":"right","toNode":"0d6f69f7dc8922df","toSide":"left"},
+		{"id":"65682ce68e6a37ad","fromNode":"d4dd09c41db66af7","fromSide":"right","toNode":"9a2445d0629ce83c","toSide":"left"}
+	]
+}
